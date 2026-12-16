@@ -433,7 +433,7 @@ export const featuredSide: SideProject[] = [
   },
   {
     id: 'cookly',
-    title: '둘만의 요리 레시피',
+    title: '우리 둘의 레시피북',
     desc: '재료·카테고리로 레시피를 검색하고 사진, 재료, 조리 순서를 기록하는 모바일 레시피북. IndexedDB 기반 로컬 저장, 작성 중 초안 복원, JSON 백업과 PWA 오프라인 사용을 지원합니다.',
     stack:
       'React · TypeScript · Vite · Tailwind CSS · Zustand · IndexedDB · PWA',
