@@ -70,8 +70,8 @@ test('all original projects and links survive the reorganization', async () => {
     assert.equal(current.image, old.image)
   }
   const simulator = allSide.find((p) => p.id === 'dividend')
-  assert.equal(simulator.repo, '')
-  assert.equal(simulator.demo, '')
+  assert.equal(simulator.repo, 'https://github.com/aamoos/stock')
+  assert.equal(simulator.demo, 'https://stock-ten-iota.vercel.app/')
   assert.equal(simulator.stack, '')
   assert.equal(data.isWebUrl('https://github.com/aamoos/frontend-todo'), false)
   assert.equal(data.isWebUrl('https://github.com/aamoos/vue-stock'), true)

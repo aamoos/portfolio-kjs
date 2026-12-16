@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="480" viewBox="0 0 900 480" role="img" aria-labelledby="title desc">
-  <title id="title">MoneyNote 가상 데이터 미리보기</title>
+  <title id="title">생활가계부 가상 데이터 미리보기</title>
   <desc id="desc">실제 자산과 무관한 예시. 수입 300만원, 지출 120만원, 잔액 180만원.</desc>
   <rect width="900" height="480" fill="#eef2f8"/>
   <g font-family="Malgun Gothic, sans-serif">
-    <text x="50" y="66" fill="#243754" font-size="30" font-weight="700">MoneyNote</text>
+    <text x="50" y="66" fill="#243754" font-size="30" font-weight="700">생활가계부</text>
     <rect x="574" y="32" width="276" height="42" rx="21" fill="#dce7f8"/><text x="712" y="59" text-anchor="middle" fill="#294d83" font-size="17" font-weight="700">가상 데이터 · 실제 자산과 무관</text>
     <g fill="white"><rect x="50" y="100" width="250" height="114" rx="14"/><rect x="325" y="100" width="250" height="114" rx="14"/><rect x="600" y="100" width="250" height="114" rx="14"/><rect x="50" y="238" width="486" height="194" rx="14"/><rect x="560" y="238" width="290" height="194" rx="14"/></g>
     <g fill="#61718b" font-size="18"><text x="74" y="137">이번 달 수입</text><text x="349" y="137">이번 달 지출</text><text x="624" y="137">이번 달 잔액</text></g>
