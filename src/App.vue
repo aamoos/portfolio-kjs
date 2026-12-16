@@ -471,7 +471,7 @@ onUnmounted(() => {
               <img
                 v-if="project.image"
                 :src="project.image"
-                :alt="`${project.title} 화면`"
+                :alt="`${project.title} ${project.imageNote ?? '화면'}`"
                 loading="lazy"
                 width="600"
                 height="320"
@@ -483,6 +483,9 @@ onUnmounted(() => {
                 >
               </div>
               <div class="side-body">
+                <p v-if="project.imageNote" class="small-note">
+                  {{ project.imageNote }}
+                </p>
                 <h3>{{ project.title }}</h3>
                 <p>{{ project.desc }}</p>
                 <p v-if="project.stack" class="small-note">

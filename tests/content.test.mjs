@@ -59,7 +59,7 @@ test('all original projects and links survive the reorganization', async () => {
   const allWork = [...data.featuredWork, ...data.otherWork]
   const allSide = [...data.featuredSide, ...data.otherSide]
   assert.equal(data.featuredWork.length, 6)
-  assert.equal(data.featuredSide.length, 5)
+  assert.equal(data.featuredSide.length, 7)
   assert.equal(allWork.length, original.careers.length + 2)
   assert.equal(new Set(allWork.map((p) => p.id)).size, allWork.length)
   for (const old of original.projects) {

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="480" viewBox="0 0 900 480" role="img" aria-labelledby="title desc">
+  <title id="title">MoneyNote 가상 데이터 미리보기</title>
+  <desc id="desc">실제 자산과 무관한 예시. 수입 300만원, 지출 120만원, 잔액 180만원.</desc>
+  <rect width="900" height="480" fill="#eef2f8"/>
+  <g font-family="Malgun Gothic, sans-serif">
+    <text x="50" y="66" fill="#243754" font-size="30" font-weight="700">MoneyNote</text>
+    <rect x="574" y="32" width="276" height="42" rx="21" fill="#dce7f8"/><text x="712" y="59" text-anchor="middle" fill="#294d83" font-size="17" font-weight="700">가상 데이터 · 실제 자산과 무관</text>
+    <g fill="white"><rect x="50" y="100" width="250" height="114" rx="14"/><rect x="325" y="100" width="250" height="114" rx="14"/><rect x="600" y="100" width="250" height="114" rx="14"/><rect x="50" y="238" width="486" height="194" rx="14"/><rect x="560" y="238" width="290" height="194" rx="14"/></g>
+    <g fill="#61718b" font-size="18"><text x="74" y="137">이번 달 수입</text><text x="349" y="137">이번 달 지출</text><text x="624" y="137">이번 달 잔액</text></g>
+    <g font-size="30" font-weight="700"><text x="74" y="183" fill="#315eae">3,000,000원</text><text x="349" y="183" fill="#243754">1,200,000원</text><text x="624" y="183" fill="#278269">1,800,000원</text></g>
+    <text x="74" y="275" fill="#243754" font-size="20" font-weight="700">주간 지출 흐름</text>
+    <path d="M84 391H504M84 352H504M84 313H504" stroke="#e9eef5"/>
+    <g fill="#92b3e5"><rect x="113" y="338" width="46" height="53" rx="5"/><rect x="208" y="310" width="46" height="81" rx="5"/><rect x="303" y="354" width="46" height="37" rx="5"/><rect x="398" y="326" width="46" height="65" rx="5"/></g>
+    <g fill="#61718b" font-size="14" text-anchor="middle"><text x="136" y="415">1주</text><text x="231" y="415">2주</text><text x="326" y="415">3주</text><text x="421" y="415">4주</text></g>
+    <text x="584" y="275" fill="#243754" font-size="20" font-weight="700">지출 분류</text>
+    <circle cx="631" cy="349" r="40" fill="none" stroke="#dce7f8" stroke-width="15"/><path d="M631 309A40 40 0 1 1 593 361" fill="none" stroke="#517cc0" stroke-width="15"/>
+    <g fill="#61718b" font-size="16"><text x="696" y="327">생활비</text><text x="696" y="356">식비</text><text x="696" y="385">기타 지출</text></g>
+    <text x="850" y="460" text-anchor="end" fill="#61718b" font-size="14">포트폴리오 소개용 가상 화면</text>
+  </g>
+</svg>

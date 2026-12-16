@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="480" viewBox="0 0 900 480" role="img" aria-labelledby="title desc">
+  <title id="title">Cookly 레시피북 예시</title>
+  <desc id="desc">레시피 검색과 재료별 요리 기록을 소개하는 가상 화면</desc>
+  <rect width="900" height="480" fill="#f4f6ef"/>
+  <g font-family="Malgun Gothic, sans-serif">
+    <text x="50" y="68" fill="#244c3b" font-size="32" font-weight="700">Cookly</text>
+    <text x="850" y="64" text-anchor="end" fill="#546954" font-size="17">나만의 레시피북</text>
+    <rect x="50" y="100" width="800" height="52" rx="14" fill="white"/>
+    <circle cx="79" cy="124" r="9" fill="none" stroke="#748277" stroke-width="2"/><path d="m86 131 7 7" stroke="#748277" stroke-width="2"/>
+    <text x="114" y="132" fill="#748277" font-size="18">요리 이름이나 재료로 검색</text>
+    <rect x="50" y="174" width="76" height="34" rx="17" fill="#244c3b"/><text x="88" y="197" text-anchor="middle" fill="white" font-size="16">전체</text>
+    <text x="155" y="197" fill="#546954" font-size="16">한식</text><text x="231" y="197" fill="#546954" font-size="16">양식</text><text x="307" y="197" fill="#546954" font-size="16">간식</text>
+    <g fill="white"><rect x="50" y="232" width="250" height="195" rx="16"/><rect x="325" y="232" width="250" height="195" rx="16"/><rect x="600" y="232" width="250" height="195" rx="16"/></g>
+    <g stroke-width="10"><ellipse cx="175" cy="293" rx="65" ry="39" fill="#f2d5a2" stroke="#f7eee0"/><ellipse cx="450" cy="293" rx="65" ry="39" fill="#c3d9a3" stroke="#eef3e6"/><ellipse cx="725" cy="293" rx="65" ry="39" fill="#e4aa74" stroke="#f7eee0"/></g>
+    <g fill="#355d41"><ellipse cx="154" cy="286" rx="18" ry="7" transform="rotate(-20 154 286)"/><ellipse cx="189" cy="302" rx="19" ry="7"/><ellipse cx="436" cy="285" rx="20" ry="9"/><ellipse cx="465" cy="303" rx="17" ry="8"/></g>
+    <g fill="#b8643c"><circle cx="176" cy="281" r="7"/><circle cx="201" cy="291" r="6"/><circle cx="448" cy="308" r="7"/></g>
+    <g fill="#263d30" font-size="20" font-weight="700"><text x="72" y="367">채소 볶음밥</text><text x="347" y="367">그린 샐러드</text><text x="622" y="367">프렌치토스트</text></g>
+    <g fill="#68766c" font-size="16"><text x="72" y="399">재료 체크 · 조리 순서</text><text x="347" y="399">사진과 함께 기록</text><text x="622" y="399">오프라인에서도 확인</text></g>
+    <text x="850" y="458" text-anchor="end" fill="#68766c" font-size="14">기능 소개용 예시 화면</text>
+  </g>
+</svg>

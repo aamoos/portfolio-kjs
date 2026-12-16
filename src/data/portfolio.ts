@@ -394,6 +394,7 @@ export interface SideProject {
   stack: string
   desc: string
   image: string
+  imageNote?: string
   demo?: string
   repo: string
   id: string
@@ -421,6 +422,28 @@ const side = legacySide.map((p) => ({
 }))
 export const featuredSide: SideProject[] = [
   {
+    id: 'cookly',
+    title: 'Cookly · 나만의 레시피북',
+    desc: '재료·카테고리로 레시피를 검색하고 사진, 재료, 조리 순서를 기록하는 모바일 레시피북. IndexedDB 기반 로컬 저장, 작성 중 초안 복원, JSON 백업과 PWA 오프라인 사용을 지원합니다.',
+    stack:
+      'React · TypeScript · Vite · Tailwind CSS · Zustand · IndexedDB · PWA',
+    image: '/assets/img/portfolio-cookly.svg',
+    imageNote: '기능 소개용 예시 화면',
+    repo: 'https://github.com/aamoos/cookly',
+    demo: 'https://cookly-mu.vercel.app/',
+  },
+  {
+    id: 'money-note',
+    title: 'MoneyNote · 가계부와 자산 관리',
+    desc: '수입·지출과 고정 지출을 기록하고 차트로 소비 흐름을 확인하는 가계부. 주식 관리와 가족 공간을 함께 제공해 가계의 재무 현황을 한곳에서 관리합니다.',
+    stack:
+      'Next.js · React · TypeScript · Tailwind CSS · Supabase · TanStack Query · Recharts',
+    image: '/assets/img/portfolio-money-note.svg',
+    imageNote: '가상 데이터로 구성한 예시 화면 · 실제 자산과 무관',
+    repo: 'https://github.com/aamoos/MoneyNote',
+    demo: 'https://money-note-sandy.vercel.app/',
+  },
+  {
     id: 'dividend',
     title: '월배당 자산 시뮬레이터',
     desc: '월 적립금, 배당 재투자, 계좌별 세율, ETF 분배율 등을 반영하여 장기 자산 변화를 시뮬레이션하고 비교하는 웹 서비스',
@@ -433,11 +456,15 @@ export const featuredSide: SideProject[] = [
     side.find((p) => p.id === id)!,
   ),
 ]
-export const otherSide = side.filter(
+export const otherSide: SideProject[] = side.filter(
   (p) => !featuredSide.some((f) => f.id === p.id),
 )
 // Preserve the original address; hide its button until the repository is public or corrected.
-const unavailableUrls = new Set(['https://github.com/aamoos/frontend-todo']) // HTTP 404, checked 2026-12-16
+const unavailableUrls = new Set([
+  'https://github.com/aamoos/frontend-todo',
+  'https://github.com/aamoos/cookly',
+  'https://github.com/aamoos/MoneyNote',
+]) // HTTP 404 for unauthenticated visitors, checked 2026-12-16
 export function isWebUrl(value?: string): value is string {
   return !!value && /^https?:\/\//.test(value) && !unavailableUrls.has(value)
 }
