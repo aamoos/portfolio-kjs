@@ -22,3 +22,8 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Local tooling and private resume
+.npm-cache/
+.tools/
+이력서 _772opop.pdf

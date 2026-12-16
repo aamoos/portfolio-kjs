@@ -5,7 +5,9 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc && vite build",
+    "build": "vue-tsc --noEmit && vite build",
+    "typecheck": "vue-tsc --noEmit",
+    "test": "node --test tests/content.test.mjs",
     "preview": "vite preview"
   },
   "devDependencies": {
@@ -13,7 +15,8 @@
     "sass": "^1.93.2",
     "typescript": "~5.9.3",
     "vite": "^7.1.7",
-    "vite-plugin-vuetify": "^2.1.2"
+    "vite-plugin-vuetify": "^2.1.2",
+    "vue-tsc": "^3.4.2"
   },
   "dependencies": {
     "@mdi/font": "^7.4.47",
