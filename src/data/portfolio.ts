@@ -448,8 +448,8 @@ export const featuredSide: SideProject[] = [
     desc: '수입·지출과 고정 지출을 기록하고 차트로 소비 흐름을 확인하는 가계부. 주식 관리와 가족 공간을 함께 제공해 가계의 재무 현황을 한곳에서 관리합니다.',
     stack:
       'Next.js · React · TypeScript · Tailwind CSS · Supabase · TanStack Query · Recharts',
-    image: '/assets/img/portfolio-money-note.svg',
-    imageNote: '가상 데이터로 구성한 예시 화면 · 실제 자산과 무관',
+    image: '/assets/img/portfolio-money-note.png',
+    imageNote: '실제 UI 캡처 · 금액과 이름은 가상 데이터',
     repo: 'https://github.com/aamoos/MoneyNote',
     demo: 'https://money-note-sandy.vercel.app/',
   },
